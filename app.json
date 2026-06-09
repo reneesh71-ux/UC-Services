@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "urban-company-clone",
-    "slug": "urban-company-clone",
+    "slug": "uc-services",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,6 +20,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "31e3342a-24a8-4a7f-abd8-bb916153f2b5"
+      }
+    },
+    "owner": "reneesh"
   }
 }
